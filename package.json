@@ -1,7 +1,7 @@
 {
   "name": "featurely-cursor",
   "private": true,
-  "description": "Cursor Marketplace plugin for Featurely",
+  "description": "Cursor plugin for Pullwish",
   "scripts": {
     "validate": "node scripts/validate.mjs"
   }
