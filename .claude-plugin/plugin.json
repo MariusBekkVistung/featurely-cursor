@@ -1,16 +1,17 @@
 {
   "name": "featurely",
-  "displayName": "Featurely",
-  "version": "1.0.3",
-  "description": "Connect Claude Code to your Featurely workspace. Pick a project by name, then query features, bugs, comments, tasks, votes, errors, logs, analytics, releases, roadmap, and changelog; update status and publish releases; install Featurely SDKs with accurate docs.",
+  "displayName": "Pullwish",
+  "version": "1.0.4",
+  "description": "Connect Claude Code to your Pullwish workspace. Pick a project by name, then query features, bugs, comments, tasks, votes, errors, logs, analytics, releases, roadmap, changelog, AI Workflow, and translations; update status and publish releases; install @pullwish/* SDKs with accurate docs.",
   "author": {
-    "name": "Featurely",
-    "email": "support@featurely.no"
+    "name": "Pullwish",
+    "email": "support@pullwish.com"
   },
-  "homepage": "https://www.featurely.no",
+  "homepage": "https://www.pullwish.com",
   "repository": "https://github.com/MariusBekkVistung/featurely-cursor",
   "license": "MIT",
   "keywords": [
+    "pullwish",
     "featurely",
     "feedback",
     "features",

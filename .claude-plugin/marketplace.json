@@ -1,9 +1,9 @@
 {
   "name": "featurely",
-  "description": "Featurely product management skills, commands, and agent for Claude Code.",
+  "description": "Pullwish product management skills, commands, and agent for Claude Code.",
   "owner": {
-    "name": "Featurely",
-    "email": "support@featurely.no"
+    "name": "Pullwish",
+    "email": "support@pullwish.com"
   },
   "plugins": [
     {
